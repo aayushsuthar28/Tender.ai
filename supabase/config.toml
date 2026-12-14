@@ -1,0 +1,16 @@
+project_id = "xjdhcbxexpfjsfamdkgz"
+
+[functions.contact]
+verify_jwt = false
+
+[functions.rfq]
+verify_jwt = false
+
+[functions.vendor-apply]
+verify_jwt = false
+
+[functions.plans]
+verify_jwt = false
+
+[functions.payments]
+verify_jwt = false
